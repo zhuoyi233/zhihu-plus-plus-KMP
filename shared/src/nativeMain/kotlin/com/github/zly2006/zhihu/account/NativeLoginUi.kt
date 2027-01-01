@@ -31,8 +31,6 @@ actual val supportedLoginMethods: List<LoginMethod> = listOf(
     LoginMethod.Qr,
 )
 
-actual val isLoginRiskControlSupported: Boolean = false
-
 @Composable
 actual fun rememberLoginHttpClient(cookies: MutableMap<String, String>): HttpClient {
     val store = defaultNativeAccountStore
@@ -88,10 +86,3 @@ actual fun QrLoginPane(onLoginSuccess: (String) -> Unit) {
 @Composable
 actual fun WebLoginPane(onLoginSuccess: (String) -> Unit): Unit =
     error("$platformName 暂不支持网页登录")
-
-@Composable
-actual fun LoginRiskControlPane(
-    url: String,
-    cookies: Map<String, String>,
-    onCookiesChanged: (Map<String, String>) -> Unit,
-): Unit = error("$platformName 暂不支持登录风控验证")

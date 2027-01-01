@@ -77,7 +77,7 @@ kotlin {
         named("ohosMain") {
             dependencies {
                 api("org.jetbrains.compose.export:export:1.12.0-0.1.0")
-                implementation("io.ktor:ktor-client-cio:3.5.1-0.1.0")
+                implementation("io.ktor:ktor-client-curl:3.5.1-0.1.0")
             }
         }
     }
